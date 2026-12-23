@@ -29,6 +29,7 @@ So basically, a WebRTC Leak can reveal your real IP Address even if you are usin
 > To see if your IP is leaked go to [IPLEAK.NET](https://ipleak.net/). <br />
 If you see your real IP on the Website, your IP is being leaked. <br />
 If you can see the IP Address of the VPN Server, you’re safe and your browsing is secure.
+You can also run the check from the browser toolbar with [VPN Leak Guard](https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn?utm_source=github&utm_medium=readme&utm_campaign=k3v1991-webrtc) ([source](https://github.com/ricco020/vpn-leak-guard)), a Chrome extension that compares the WebRTC candidates with your public IP. <br />
 <br />
 
 ## WebRTC Leaks can be blocked
